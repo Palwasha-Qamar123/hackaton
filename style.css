@@ -1,0 +1,188 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.container{
+    background: black;
+    width: 1400px;
+    margin: 0 auto;
+    /* height: 100vh; */
+    color: white;
+}
+.article-1{
+    width: 100%;
+    margin: 20px;
+    display: flex
+}
+
+.left{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:50% ;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 40px 10px 0px 10px;
+    width: 50%;
+}
+
+.artile-2{
+    margin: 50px;
+    background: #34213480;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-radius: 10px;
+    border: 1px solid rgb(42, 51, 61);
+    padding: 20px 10px 0px 10px;
+}
+
+h1{
+    color: palevioletred;
+}
+
+.cards{
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.crd{
+    background-color: #34213480;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    border: 1px solid rgb(42, 51, 61);
+    padding:30px 10px;
+    
+}
+
+.art-4-top{
+    display: flex;
+    width: 100%;
+}
+.art-4-top-left{
+    background-color: #34213480;
+    border-radius: 1px solid rgb(42, 51, 61);
+    width: 50%;
+}
+.art-4-end{
+    display: flex;
+    width: 100%;
+}
+.art-4-end-left{
+    background-color: #34213480;
+    border-radius: 10px solid rgb(42, 51, 61);
+    width: 40%;
+}
+.art-4-end-right{
+    width: 60%;
+}
+.art-4-center{
+    display: flex;
+    width: 100%;
+}
+.art-4-center-left{
+    width: 50%;
+}
+.art-4-center-right{
+    background-color: #34213480;
+    width: 40%;
+}
+.art-5{
+    display: flex;
+    width: 100%;
+}
+.art-5-left{
+    width: 50%;
+}
+.art-5-right{
+    width: 50%;
+}
+
+@media(max-width:991px){
+      .article-1{
+        flex-direction: column-reverse;
+      }
+      .left{
+        margin-top: 30px;
+        width: 100%;
+      }
+      .right{
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+      }
+      .artile-2{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin: 50px;
+      }
+      .art-3{
+         padding-left: 20px;
+      }
+      .crd{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .art-4-top{
+        flex-direction: column;
+        width: 100%;
+      }
+      .art-4-top-left{
+        width: 90%;
+      }
+      .art-4-center{
+        flex-direction: column-reverse;
+      }
+      .art-4-center-left{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .art-4-center-right{
+        width: 90%;
+      }
+      .art-4-end{
+        flex-direction: column;
+      }
+      .art-4-end-left{
+        width: 90%;
+      }
+      .art-4-end-right{
+        width: 100%;
+      }
+     .art-5{
+        flex-direction: column;
+     }
+     .art-5-left{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+     }
+     .art-5-right{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+     }
+      
+}
